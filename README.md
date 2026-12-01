@@ -26,28 +26,24 @@ Your tasks are stored locally on your device using **Hive**, so they remain save
 
 ## ✨ Features
 
-- **Intro Slides:** Onboarding screens with illustrations to introduce the app.
+- **Intro Slides:** Onboarding screens with illustrations.
 - **Add Tasks:** Easily create new tasks.
-- **Due Dates:** Set optional due dates for your tasks.
+- **Due Dates:** Set optional due dates for tasks.
 - **Complete Tasks:** Tap a task to mark it as completed.
-- **Delete Tasks:** Long-press a task to delete it with a confirmation prompt.
-- **Dark Blue Theme:** A clean and attractive dark blue user interface.
+- **Delete Tasks:** Long-press a task to delete it with confirmation.
+- **Dark Blue Theme:** A clean and attractive dark blue interface.
 - **Local Storage:** Tasks are saved on your device using Hive.
-- **Persistent Data:** Your tasks remain saved even after closing and reopening the app.
+- **Persistent Data:** Tasks remain saved even after closing and reopening the app.
 
 ## 🛠️ Built With
 
-- [Flutter](https://flutter.dev/) – UI framework
-- [Dart](https://dart.dev/) – Programming language
-- [Hive](https://pub.dev/packages/hive) – Local database for storing tasks
+- [Flutter](https://flutter.dev/)
+- [Dart](https://dart.dev/)
+- [Hive](https://pub.dev/packages/hive)
 
 ## 🚀 Getting Started
 
-Follow these steps to run the project locally.
-
 ### Prerequisites
-
-Make sure you have installed:
 
 - Flutter SDK
 - Dart SDK
@@ -59,13 +55,13 @@ Make sure you have installed:
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/your-username/my-daily-planner.git
+git clone https://github.com/Israel2461/my-flutter-daily-planner.git
 ```
 
 **2. Navigate to the project directory**
 
 ```bash
-cd my-daily-planner
+cd my-flutter-daily-planner
 ```
 
 **3. Install dependencies**
@@ -80,39 +76,16 @@ flutter pub get
 flutter run
 ```
 
-## 📂 Project Structure
-
-```text
-my-daily-planner/
-│
-├── screenshots/
-│   ├── addTaskspage.png
-│   ├── completedTasks.png
-│   ├── deletePage.png
-│   ├── homePage.png
-│   ├── introPage1.png
-│   ├── introPage2.png
-│   ├── introPage3.png
-│   └── tasksPage.png
-│
-├── lib/
-├── pubspec.yaml
-├── pubspec.lock
-└── README.md
-```
-
 ## 💾 Data Storage
 
-The application uses **Hive**, a lightweight and fast local database, to store tasks directly on the device.
-
-This allows users to access their saved tasks without needing an internet connection.
+The application uses **Hive**, a lightweight local database, to store tasks directly on the device. This allows users to access their saved tasks without needing an internet connection.
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Israel2461**
 
-- GitHub: [@your-username](https://github.com/your-username)
+- GitHub: [@Israel2461](https://github.com/Israel2461)
+- Repository: [My Flutter Daily Planner](https://github.com/Israel2461/my-flutter-daily-planner)
 
 ---
 
-⭐ If you find this project useful, consider giving it a star!
